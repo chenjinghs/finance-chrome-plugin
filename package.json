@@ -1,0 +1,10 @@
+{
+  "name": "jin10-realtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Jin10 Realtime Chrome MV3 Extension (no build, native ES modules). package.json exists only to enable Node ESM resolution for unit tests.",
+  "scripts": {
+    "test": "node --test --test-force-exit \"tests/*.test.mjs\""
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>Jin10 Realtime</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1 class="topbar__title">Jin10 Realtime</h1>
+      <div class="topbar__actions">
+        <span id="last-refresh" class="topbar__last" aria-live="polite" title="最近一次成功拉取时间"></span>
+        <button id="refresh-btn" class="topbar__refresh" type="button" aria-label="刷新" title="立即刷新">
+          <span aria-hidden="true">↻</span>
+        </button>
+        <label class="topbar__filter">
+          <span class="visually-hidden">筛选</span>
+          <select id="filter-select" aria-label="筛选重要性">
+            <option value="all">全部</option>
+            <option value="1">★ ≥ 1</option>
+            <option value="2">★ ≥ 2</option>
+          </select>
+        </label>
+      </div>
+    </header>
+    <main id="list" class="list" role="list" aria-live="polite"></main>
+    <p id="empty" class="empty" hidden>暂无快讯，等待 SW 拉取…</p>
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>
